@@ -11,7 +11,7 @@ spec:
       - ReadWriteOnce
     resources:
       requests:
-        storage: 500Gi
+        storage: 700Gi
   containerTemplate:
     env:
       - name: AWS_ACCESS_KEY_ID
